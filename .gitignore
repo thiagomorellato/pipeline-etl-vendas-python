@@ -1,0 +1,11 @@
+# Pasta de Saída
+output/
+
+# Ambiente Virtual
+venv/
+*.env
+.env
+
+# Cache do Python
+__pycache__/
+*.pyc

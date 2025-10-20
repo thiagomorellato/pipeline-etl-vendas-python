@@ -1,0 +1,26 @@
+[
+  {
+    "customer_id": 1,
+    "name": "Alice",
+    "state": "SP",
+    "birth_date": "1990-05-15"
+  },
+  {
+    "customer_id": 2,
+    "name": "Bob",
+    "state": "RJ",
+    "birth_date": "1985-11-30"
+  },
+  {
+    "customer_id": 3,
+    "name": "Charlie",
+    "state": "MG",
+    "birth_date": "2000-07-20"
+  },
+  {
+    "customer_id": 5,
+    "name": "Eve",
+    "state": "SP",
+    "birth_date": "1995-03-10"
+  }
+]
