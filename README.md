@@ -33,7 +33,7 @@ projeto_etl_vendas/
 │   └── pipeline.py     # Orquestrador principal
 ├── requirements.txt
 └── README.md
-
+```
 ## Processo de ETL
 
 O pipeline é orquestrado pelo `src/pipeline.py` e segue 3 etapas:
